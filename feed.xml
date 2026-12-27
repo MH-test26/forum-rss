@@ -7,7 +7,70 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:14:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:23:24 +0000</lastBuildDate>
+    <item>
+      <title>[FinExpert vlakno 1120912] Milos: A není to ve výsledku jedno, jestli to byl podvodník nebo hacker?</title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269916#p14269916</link>
+      <description><![CDATA[<div class="content">A není to ve výsledku jedno, jestli to byl podvodník nebo hacker?</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269916#p14269916</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] dduchodce: Slovo útok neznamená automaticky hackerský ani kybernetický útok. Prostě to může být útok </title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269896#p14269896</link>
+      <description><![CDATA[<div class="content">Slovo útok neznamená automaticky hackerský ani kybernetický útok. Prostě to může být útok podvodníka, který zneužil SEPAinkaso. <br/><br/>Jediné psané vyjádření banky jsem našel na facebooku, což je samo o sobě směšné, jak banka komunikuje s veřejností, ale nepoužila slovo kybernetický ani hackerský. <br/><br/><!-- m --><a class="postlink" href="https://www.facebook.com/story.php?story_fbid=1498374645776573&amp;id=100068121561607" ref="nofollow">https://www.facebook.com/story.php?stor ... 8121561607</a><!-- m --></div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269896#p14269896</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] malyp: chjo Seznam „Naši IT specialisté útok odhalili a zastavili. Provoz banky byl včera omezen </title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269895#p14269895</link>
+      <description><![CDATA[<div class="content">chjo Seznam „Naši IT specialisté útok odhalili a zastavili. Provoz banky byl včera omezen pouze zhruba na třicet minut, dnes banka funguje normálně v plném rozsahu,“ uvedl Kopeček.<br/><br/><!-- m --><a class="postlink" href="https://dnesinak.sk/exkluzivne-pre-dnesinak-rozhovor-s-dotknutym-klientom-fio-banky-bankarka-mi-povedala-ze-pokusy-o-preposlanie-boli-aj-na-dalsich-mojich-uctoch/" ref="nofollow">https://dnesinak.sk/exkluzivne-pre-dnes ... ch-uctoch/</a><!-- m --><br/><br/><!-- m --><a class="postlink" href="https://www.bratislavak.sk/clanky/16989/po-velkom-vypadku-fio-banky-prichadza-sok-klientom-zmizlo-z-uctov-pol-miliona-eur-banka-potvrdila-utok" ref="nofollow">https://www.bratislavak.sk/clanky/16989 ... rdila-utok</a><!-- m --></div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269895#p14269895</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] dduchodce: Nikdo nepsal nic o okamžité platbě, naopak bych předpokládal, že ta avíza klientům přišla,</title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269891#p14269891</link>
+      <description><![CDATA[<div class="content">Nikdo nepsal nic o okamžité platbě, naopak bych předpokládal, že ta avíza klientům přišla, když platby hned běželi do banky reklamovat. Pouze neproběhla autorizace platby, což mohlo být právě kvůli tomu mandátu SEPAinkasa, které mohlo být povoleno, a než automatické povolení SEPA inkasa zakázali a otestovali to, potřebovali lidem na půl hodiny odstavit systém.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269891#p14269891</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] malyp: Když už to tu tak rozebíráte, určitě jste si všiml že: - nejen pro Seznam mluvčí Fio označ</title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269879#p14269879</link>
+      <description><![CDATA[<div class="content">Když už to tu tak rozebíráte, určitě jste si všiml že: <br/>- nejen pro Seznam mluvčí Fio označil incident za útok „Naši IT specialisté útok odhalili a zastavili. Provoz banky byl včera omezen pouze zhruba na třicet minut, dnes banka funguje normálně v plném rozsahu,“ uvedl Kopeček.<br/> - klienti nedostali avízo a ani neautorizovali = NEpotvrzovali platbu.<br/> - sám mám jen českou Fio banku, kde se inkaso musí povolit jinak jej nelze realizovat. A okamžitá platba je v ČR omezena na 4tis.EUR a podle všeho co jsem dohledal v SK je to také.<br/>- podle VOP čl.28 je SEPA inkaso převod "s ktorým klient ako platiteľ vyjadril predchádzajúci súhlas (mandát)"<br/><br/>Takže se opravdu kdosi musel v systémech banky pohrabat - kyberneticky zaútočit, aby neodešly avíza, nebylo třeba klientův souhlas ani autorizaci a odešla okamžitá platba vyšší než 4000 EUR.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269879#p14269879</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] dduchodce: Jako kyberútok nebo hackerský útok to označili pouze novináři, asi aby zaujali čtenáře, ml</title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269856#p14269856</link>
+      <description><![CDATA[<div class="content">Jako kyberútok nebo hackerský útok to označili pouze novináři, asi aby zaujali čtenáře, mluvčí Fio banky to označil na dotazy novinářů jen jako "incident" a od té doby banka mlčí jako hrob. <br/><br/>Cituji mluvčího Fio, tak jak to přepsali v E15: <br/>„Můžeme potvrdit, že útočníkovi se podařilo využít veřejně známá čísla transparentních účtů a úspěšně zrealizovat podvodné platby zhruba u třiceti klientů,“ potvrdil mluvčí Fio banky Karel Kopeček s tím, že specialisté incident zastavili a poškozeným zákazníkům peníze vrací.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269856#p14269856</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] malyp: no proto je to označeno za kyber útok, protože kdyby to bylo jen inkaso a nestalo se to v </title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269830#p14269830</link>
+      <description><![CDATA[<div class="content">no proto je to označeno za kyber útok, protože kdyby to bylo jen inkaso a nestalo se to v tom objemu tak to klient(jeden / dva) budou řešit reklamaci. Zde zasáhla banka a dál to řeší.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269830#p14269830</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] dasvoboda: Nejstrašidelnější alternativa je právě to, že útočník dosáhne, aby banka odeslala platbu, </title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269828#p14269828</link>
+      <description><![CDATA[<div class="content">Nejstrašidelnější alternativa je právě to, že útočník dosáhne, aby banka odeslala platbu, aniž by ji klient vůbec dostal k autorizaci.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269828#p14269828</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FinExpert vlakno 1120912] Torns: V Litvě zrovna u soudu řeší, že místní centrální banka odebrala licenci jedné tamní finanč</title>
+      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269826#p14269826</link>
+      <description><![CDATA[<div class="content">V Litvě zrovna u soudu řeší, že místní centrální banka odebrala licenci jedné tamní finanční instituci*, protože mimo jiné prováděla SEPA inkasa, i když na to neměla oprávnění. <br/>*Alternative Payments UAB<br/><br/>Ale to jen tak pro zajímavost. Jinak proti SEPA Direct Debit Fraud imho hraje to, že příkaz k inkasu musí do banky plátce přijít minimálně den předem, takže by útok museli odhalit a zastavit (vyjádření Fio) až při převodu peněz. A v přehledu plateb na transparentních účtech je u inkasa jasně napsáno inkaso, takže by to poškozený klient do médií asi nepopisoval jako platba bez autorizace.</div>]]></description>
+      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14269826#p14269826</guid>
+      <pubDate>Sun, 27 Dec 2026 11:22:45 +0000</pubDate>
+    </item>
     <item>
       <title>[FinExpert vlakno 1120912] xls: Tak to zkusím. V minulosti to byl opruz, že to neumělo pracovat s více kartama, takže nepo</title>
       <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14269345#p14269345</link>
@@ -2047,69 +2110,6 @@
       <description><![CDATA[<div class="content">Evropská komise bez podmínek schválila plán italské skupiny UniCredit na převzetí německé Commerzbank, což představuje největší přeshraniční bankovní fúzi v Evropě od globální finanční krize. Tím Unicredit schlamstne i mBanku. <!-- m --><a class="postlink" href="https://www.e15.cz/byznys/finance-a-bankovnictvi/evropska-komise-bez-podminek-schvalila-prevzeti-commerzbank-italskou-skupinou-unicredit-1437348" ref="nofollow">https://www.e15.cz/byznys/finance-a-ban ... it-1437348</a><!-- m --></div>]]></description>
       <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252849#p14252849</guid>
       <pubDate>Fri, 20 Nov 2026 13:28:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 301647] petr.novak888: mBank bude nově spadat pod Unicredit, máme se na co těšit.</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252845#p14252845</link>
-      <description><![CDATA[<div class="content">mBank bude nově spadat pod Unicredit, máme se na co těšit.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252845#p14252845</guid>
-      <pubDate>Fri, 20 Nov 2026 13:28:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1078058] minarjo: Ano, individuální - podobnou jsem měl cca na půl roku kolem Vánoc vloni, když jsem ještě u</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252745#p14252745</link>
-      <description><![CDATA[<div class="content">Ano, individuální - podobnou jsem měl cca na půl roku kolem Vánoc vloni, když jsem ještě u UCB účet měl.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252745#p14252745</guid>
-      <pubDate>Fri, 20 Nov 2026 13:28:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1120912] Schwarzie: Fungují. Okamžitá do ČS v pohodě proběhla.</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252569#p14252569</link>
-      <description><![CDATA[<div class="content">Fungují. Okamžitá do ČS v pohodě proběhla.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252569#p14252569</guid>
-      <pubDate>Fri, 20 Nov 2026 13:28:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1120912] vlazy: Funguje vám bankovnictví FIO tak jak má. Nejde mi zadat platbu a při odeslání platby to zo</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252563#p14252563</link>
-      <description><![CDATA[<div class="content">Funguje vám bankovnictví FIO tak jak má. Nejde mi zadat platbu a při odeslání platby to zobrazí, že "Aktivní platby jsou dočasně nedostupné". Zkouším to v mobilní aplikaci.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252563#p14252563</guid>
-      <pubDate>Fri, 20 Nov 2026 13:28:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1131529] Alpha8520: Jestli to bylo na mě, tak já nemluvím o tom, že to není na Premium. Já mluvím o té formě, </title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252494#p14252494</link>
-      <description><![CDATA[<div class="content">Jestli to bylo na mě, tak já nemluvím o tom, že to není na Premium. Já mluvím o té formě, kdy nazývají dárkem lístek do slosování o dárek.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252494#p14252494</guid>
-      <pubDate>Wed, 18 Nov 2026 13:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1131529] technikus: Ne vždy je všechno pro všechny. KB taky nedala 4,2 % premiovým účtům, stejně tak na firemn</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252476#p14252476</link>
-      <description><![CDATA[<div class="content">Ne vždy je všechno pro všechny. <br/>KB taky nedala 4,2 % premiovým účtům, stejně tak na firemní SIM tarify se nevztahují vánoční akce, speciální nabídky.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252476#p14252476</guid>
-      <pubDate>Wed, 18 Nov 2026 13:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1131529] Alpha8520: Hlavně by si ČSOB mělo ujasnit, co je vánoční dárek. Většinou společnosti, když něc o nazv</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252474#p14252474</link>
-      <description><![CDATA[<div class="content">Hlavně by si ČSOB mělo ujasnit, co je vánoční dárek. Většinou společnosti, když něc o nazvou vánočním dárkem (třeba operátoři data atd) to dají všem, ne, že jako vánoční dárek dostanu lístek do slosování o vánoční dárek.<br/>To je jak mít 3 děti, koupit jeden dárek, zabalit jim pod stromek čísla do slosování po rozbalení rozjet generátor náhodných čísel, kdo ho dostane.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252474#p14252474</guid>
-      <pubDate>Wed, 18 Nov 2026 13:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1131529] hopo.hopo: Mám Premium i Plus Konto. Kate mě neoblomně opakovaně odmítá do soutěže zařadit s výše uve</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252467#p14252467</link>
-      <description><![CDATA[<div class="content">Mám Premium i Plus Konto. Kate mě neoblomně opakovaně odmítá do soutěže zařadit s výše uvedeným.</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252467#p14252467</guid>
-      <pubDate>Wed, 18 Nov 2026 13:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FinExpert vlakno 1131529] wit.cz: Akce „Vánoce 2026“ je určena jen klientům s Plus Kontem, Poštovním účtem nebo Osobním účte</title>
-      <link>https://forum.finexpert.e15.cz/viewtopic.php?p=14252464#p14252464</link>
-      <description><![CDATA[<div class="content">Akce „Vánoce 2026“ je určena jen klientům s Plus Kontem, Poštovním účtem nebo Osobním účtem. Mrzí mě to, ale nemohu vás zařadit do slosování. // DISKRIMINACJÉÉ</div>]]></description>
-      <guid isPermaLink="false">https://forum.finexpert.e15.cz/viewtopic.php?p=14252464#p14252464</guid>
-      <pubDate>Wed, 18 Nov 2026 13:20:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
